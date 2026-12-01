@@ -1,5 +1,3 @@
-**PG29 Mobile Dev - Dog Hotel App**
-
 ## About the Project
 
 This project is to finish the app created earlier in the year. The goal is to use sensors as a main action and use an API for the app. As well as add authentication and user handling.
