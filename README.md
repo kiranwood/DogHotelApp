@@ -1,10 +1,10 @@
 ## About the Project
 
-This project is to finish the app created earlier in the year. The goal is to use sensors as a main action and use an API for the app. As well as add authentication and user handling.
+This project is to create an app using React Native. The goal is to use sensors as a main action and use an API for the app. As well as add authentication and user handling.
 
 ### What I did:
 
-I took the previous work I did for alpha and used Async Storage to store all the data of the dogs. Using the API, I created multiple random dogs from different breeds to add into a screen. Players can add dogs to their hotel by clicking one of the buttons. There is also a button to just clear all the dogs that are in the hotel.
+I used Async Storage to store all the data of the dogs from an api. Using the API, I created multiple random dogs from different breeds to add into a screen. I picked random data from the api to create dog info and a set amount of days the dog will stay in hotel. Players can add dogs to their hotel by clicking one of the buttons. There is also a button to just clear all the dogs that are in the hotel.
 
 Inside the `Your Dogs` screen / tab is a list of the current dogs. Clicking one of the dogs will bring to another screen showing all the dog details. From here you can click a button to select the dog as your current dog.
 
